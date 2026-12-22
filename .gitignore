@@ -1,0 +1,43 @@
+# Compiled Java files
+*.class
+bin/
+out/
+build/
+target/
+
+# External libraries
+*.jar
+/lib/
+
+# Checkstyle configuration
+checkstyle.xml
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
+*.zip
+
+# Environment variables
+.env
+
+# Laboratory README files
+/Lab*/README.md
+/Homework_*/README.md
