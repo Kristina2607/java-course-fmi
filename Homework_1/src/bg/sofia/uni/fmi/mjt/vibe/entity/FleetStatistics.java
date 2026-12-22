@@ -1,0 +1,20 @@
+package bg.sofia.uni.fmi.mjt.vibe.entity;
+
+public record FleetStatistics(int totalModels, Capability mostCommonCapability,
+    Capability mostDemandedCapability, String cheapestModelId, 
+    double averageContextWindow) {
+    
+    public FleetStatistics {
+        if (totalModels < 0) {
+            throw new IllegalArgumentException("Total models should be positive");
+        } 
+
+        if (cheapestModelId != null && cheapestModelId.isBlank()) {
+            throw new IllegalArgumentException("Cheapest model id cannot be empty");
+        }
+
+        if (averageContextWindow < 0) {
+            throw new IllegalArgumentException("Average context window cannot be negative");
+        }
+    }
+}
